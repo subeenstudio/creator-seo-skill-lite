@@ -61,4 +61,4 @@ More from SuBeen Studio: https://payhip.com/subeenstudio · https://subeenstudio
 
 ## License
 
-Free to use and edit for your own personal and commercial content (articles you publish or deliver to clients). Please do not resell or redistribute the skill file itself. The Full edition has its own single-user commercial license.
+MIT — see [LICENSE](LICENSE). Free to use, edit, share and redistribute, including for commercial content. The Full edition (*Solo Creator SEO & Content Pipeline OS*) is sold separately under its own single-user commercial license.

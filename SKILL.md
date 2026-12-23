@@ -1,6 +1,18 @@
 ---
 name: creator-seo-skill-lite
 description: Free Lite Claude Skill that plans and writes a structured, SEO-ready blog article from a target keyword, then checks it against a pre-publish checklist (title, meta description, keyword placement, headings, links, readability). Use when the user asks for a blog post, article draft, SEO outline, or pre-publish SEO check.
+version: 1.0.0
+license: MIT
+author: SuBeen Studio (subeenstudio)
+tags:
+  - seo
+  - blog-writing
+  - content-marketing
+  - claude-skill
+  - pre-publish-checklist
+metadata:
+  author: subeenstudio
+  version: "1.0.0"
 ---
 
 # Creator SEO Skill (Lite)
